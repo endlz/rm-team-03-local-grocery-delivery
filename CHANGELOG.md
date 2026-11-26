@@ -13,3 +13,5 @@
 * Блок 6. Вопросы к заказчику — `docs/06-question.md`
 * Блок 7. Допущения и риски — `docs/07-assumptions-risks.md`
 * Vision & Scope — `vision-and-scope.md` 
+* Блок 8. User stories - `08-user-stories.md`
+* Блок 9. Job storis - `09-job-stories.md`
